@@ -1,0 +1,62 @@
+# Deep AI Researcher - Project Rules and Patterns
+
+## Project Structure
+- Keep code organized according to the established directory structure
+- Place backend code in the `src` directory
+- Place frontend code in the `src/ui` directory
+- Maintain separation of concerns between API, core logic, and data handling
+
+## Code Style
+- For Python:
+  - Follow PEP 8 style guidelines
+  - Use type hints for function parameters and return values
+  - Organize imports alphabetically (standard library, third-party, local)
+  - Use meaningful variable and function names
+- For TypeScript/JavaScript:
+  - Follow Airbnb style guide conventions
+  - Use functional components with hooks for React
+  - Prefer async/await over promise chains
+  - Use descriptive variable and function names
+
+## Development Workflow
+- Always use the Python virtual environment (venv) for backend development
+- Create feature branches from main for new development
+- Write tests for new functionality
+- Document public APIs and complex logic
+- Update Memory Bank files when implementing significant changes
+
+## UI Components
+- Use UiVerse elements for UI components where possible
+- Maintain consistent styling with TailwindCSS
+- Implement responsive design for all UI components
+- Use loading states for asynchronous operations
+
+## API Design
+- Follow RESTful principles for API endpoints
+- Version APIs in the URL (e.g., /api/v1/...)
+- Use appropriate HTTP methods (GET, POST, PUT, DELETE)
+- Return consistent error responses with appropriate status codes
+
+## Research Pipeline Patterns
+- Implement clear interfaces between research pipeline components
+- Use async processing for long-running research tasks
+- Maintain traceability of information sources throughout the pipeline
+- Store intermediate research artifacts for debugging and verification
+
+## Security Considerations
+- Sanitize user inputs
+- Store sensitive configuration in environment variables
+- Implement proper authentication and authorization
+- Rate limit API endpoints
+
+## Documentation
+- Keep Memory Bank files updated with project progress
+- Document complex algorithms and research logic
+- Maintain clear API documentation
+- Update README.md with setup and usage instructions
+
+## Performance
+- Cache expensive operations
+- Use pagination for large result sets
+- Optimize database queries
+- Implement appropriate indexing strategies 
